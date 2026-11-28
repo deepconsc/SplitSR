@@ -68,7 +68,7 @@ class MeanShift(nn.Conv2d):
         self.weight.data.div_(std.view(3, 1, 1, 1))
         self.bias.data = coeff * 255 * torch.Tensor([0.4488, 0.4371, 0.4040])
         self.bias.data.div_(std)
-        self.requires_grad = False
+        self.requires_grad_(False)
 
 if __name__ == '__main__':
     block_alphas = [0.125, 0.256, 0.500, 1.000]
