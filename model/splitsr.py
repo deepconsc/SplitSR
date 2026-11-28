@@ -46,7 +46,7 @@ if __name__ == '__main__':
     x = torch.randn(1, 3, 96, 96)
     y = model(x)
 
-    assert y.shape[-1] == x.shape[-1] * 4 && y.shape[-2] == x.shape[-2] * 4
+    assert y.shape[-1] == x.shape[-1] * 4 and y.shape[-2] == x.shape[-2] * 4
 
 
     params = sum(p.numel() for p in model.parameters() if p.requires_grad)
